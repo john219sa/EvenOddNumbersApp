@@ -1,0 +1,16 @@
+H:\C#\project\pro1\EvenOddNumbersApp\EvenOddNumbersApp\bin\Debug\net10.0-windows\EvenOddNumbersApp.exe
+H:\C#\project\pro1\EvenOddNumbersApp\EvenOddNumbersApp\bin\Debug\net10.0-windows\EvenOddNumbersApp.deps.json
+H:\C#\project\pro1\EvenOddNumbersApp\EvenOddNumbersApp\bin\Debug\net10.0-windows\EvenOddNumbersApp.runtimeconfig.json
+H:\C#\project\pro1\EvenOddNumbersApp\EvenOddNumbersApp\bin\Debug\net10.0-windows\EvenOddNumbersApp.dll
+H:\C#\project\pro1\EvenOddNumbersApp\EvenOddNumbersApp\bin\Debug\net10.0-windows\EvenOddNumbersApp.pdb
+H:\C#\project\pro1\EvenOddNumbersApp\EvenOddNumbersApp\obj\Debug\net10.0-windows\EvenOddNumbersApp.Form1.resources
+H:\C#\project\pro1\EvenOddNumbersApp\EvenOddNumbersApp\obj\Debug\net10.0-windows\EvenOddNumbersApp.csproj.GenerateResource.cache
+H:\C#\project\pro1\EvenOddNumbersApp\EvenOddNumbersApp\obj\Debug\net10.0-windows\EvenOddNumbersApp.GeneratedMSBuildEditorConfig.editorconfig
+H:\C#\project\pro1\EvenOddNumbersApp\EvenOddNumbersApp\obj\Debug\net10.0-windows\EvenOddNumbersApp.AssemblyInfoInputs.cache
+H:\C#\project\pro1\EvenOddNumbersApp\EvenOddNumbersApp\obj\Debug\net10.0-windows\EvenOddNumbersApp.AssemblyInfo.cs
+H:\C#\project\pro1\EvenOddNumbersApp\EvenOddNumbersApp\obj\Debug\net10.0-windows\EvenOddNumbersApp.csproj.CoreCompileInputs.cache
+H:\C#\project\pro1\EvenOddNumbersApp\EvenOddNumbersApp\obj\Debug\net10.0-windows\EvenOddNumbersApp.dll
+H:\C#\project\pro1\EvenOddNumbersApp\EvenOddNumbersApp\obj\Debug\net10.0-windows\refint\EvenOddNumbersApp.dll
+H:\C#\project\pro1\EvenOddNumbersApp\EvenOddNumbersApp\obj\Debug\net10.0-windows\EvenOddNumbersApp.pdb
+H:\C#\project\pro1\EvenOddNumbersApp\EvenOddNumbersApp\obj\Debug\net10.0-windows\EvenOddNumbersApp.genruntimeconfig.cache
+H:\C#\project\pro1\EvenOddNumbersApp\EvenOddNumbersApp\obj\Debug\net10.0-windows\ref\EvenOddNumbersApp.dll
